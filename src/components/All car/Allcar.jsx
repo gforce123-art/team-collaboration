@@ -56,7 +56,11 @@ function Allcar (){
       </div>
 
       <p className="results">🔍 6 results found</p>
+      <img className="boxx" src="" alt="" />
+      <img className="boxc" src="" alt="" />
+      <img className="boxv" src="" alt="" />
     </div>
+    
   )
 }
   export default Allcar
